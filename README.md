@@ -14,7 +14,7 @@ The major difference between those two algorithms is the way to calculate Q-valu
 #### DDQN
 ![ddqn_y_target](/assets/y_ddqn.png)
 
-Most of the implementation is almost the same as the [implementation of DQN](https://github.com/jihoonerd/Human-level-control-through-deep-reinforcement-learning).
+Most of the implementation is almost the same as the [implementation of DQN](https://github.com/jihoon-kim-me/Human-level-control-through-deep-reinforcement-learning).
 
 ## Features
 
@@ -145,4 +145,4 @@ that this also leads to much better performance on several games.},
 ```
 
 ## Author
-Jihoon Kim ([@jihoonerd](https://github.com/jihoonerd))
+Jihoon Kim ([@jihoon-kim-me](https://github.com/jihoon-kim-me))
